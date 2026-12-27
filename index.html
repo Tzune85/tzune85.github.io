@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Tzune Labs: independent software projects, gaming tools and open-source experiments by Tzune.">
+  <meta name="theme-color" content="#111313">
+  <meta property="og:title" content="Tzune Labs — Independent software.">
+  <meta property="og:description" content="Software for the things I love. Independent apps, gaming tools and open-source experiments.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.png">
+  <title>Tzune Labs · Independent software</title>
+  <style>
+    :root{color-scheme:dark;--bg:#111313;--panel:#181c1b;--panel2:#1d2220;--ink:#f1f3eb;--muted:#a6afa8;--accent:#b8f189;--line:#343c37;--max:1180px;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}button{font:inherit}img{display:block;width:100%;height:auto}.wrap{max-width:var(--max);padding-inline:32px;margin:auto}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.skip{position:absolute;top:-100px;left:1rem;background:var(--accent);color:#111;padding:12px;z-index:10}.skip:focus{top:12px}
+    header{border-bottom:1px solid var(--line);position:relative;z-index:2;background:var(--bg)}.nav{display:flex;align-items:center;justify-content:space-between;gap:26px;min-height:80px}.brand{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-size:19px;font-weight:770;letter-spacing:-.7px}.brand small{font-weight:550;color:var(--muted);font-size:inherit}.mark{width:39px;height:39px;background:var(--accent);color:#151c14;display:grid;place-items:center;letter-spacing:-2px;font:900 20px/1 var(--mono);border-radius:8px;box-shadow:inset 0 0 0 1px #e2ffc080}.nav-right{display:flex;align-items:center;gap:30px}.nav-links{display:flex;align-items:center;gap:28px}.nav-links a{font-size:14px;color:var(--muted);font-weight:600}.nav-links a:hover{color:var(--ink)}.languages{border:1px solid var(--line);border-radius:5px;display:flex;padding:3px;gap:2px}.languages button{font:600 12px/1 var(--mono);padding:8px;cursor:pointer;background:transparent;color:var(--muted);border:0;border-radius:3px;min-width:32px}.languages button[aria-pressed=true]{color:var(--ink);background:#303a2e}
+    .hero{display:grid;grid-template-columns:1.04fr .96fr;min-height:430px;gap:45px;padding-block:64px 58px;align-items:center}.hero-copy{padding-block:14px}.eyebrow{font:600 13px/1.4 var(--mono);color:var(--accent);letter-spacing:.045em;margin:0 0 20px}.hero h1{font-size:clamp(48px,5.1vw,77px);line-height:1.01;margin:0;letter-spacing:-.072em;font-weight:850;max-width:680px}.hero h1 span{display:block;color:var(--accent)}.intro{max-width:515px;color:var(--muted);font-size:19px;line-height:1.6;margin:25px 0 31px}.buttons{display:flex;align-items:center;gap:11px;flex-wrap:wrap}.button{min-height:46px;padding:12px 19px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:720;border:1px solid var(--line);border-radius:6px;line-height:1.3;font-size:14px;transition:background .16s,color .16s,border .16s}.button.primary{background:var(--accent);color:#152113;border-color:var(--accent)}.button.primary:hover{background:#d7ffb2}.button.secondary:hover{border-color:var(--accent);color:var(--accent)}.hero-photo{border:1px solid var(--line);border-radius:12px;background:#1a2220;position:relative;overflow:hidden;aspect-ratio:1.34;isolation:isolate}.hero-photo img{width:100%;height:100%;object-fit:cover}.hero-photo::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 45px #0006}.photo-caption{position:absolute;bottom:14px;left:15px;z-index:1;color:#e3e7df;font:11px/1.5 var(--mono);background:#131b17c9;padding:5px 8px;border-radius:3px}
+    section{scroll-margin-top:24px}.projects{border-top:1px solid var(--line);padding-block:47px 49px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:25px}h2{font-size:34px;line-height:1.15;letter-spacing:-.045em;margin:0;font-weight:770}.all-link{font:600 14px/1.5 var(--mono);color:var(--accent);border-bottom:1px solid transparent}.all-link:hover{border-color:var(--accent)}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.project{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px 28px 25px;display:flex;flex-direction:column;min-width:0}.project-top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:22px}.mini-mark{height:47px;width:47px;border:1px solid #536a54;border-radius:10px;display:grid;place-items:center;background:#253327;color:#bbf6a6;font:700 19px/1 var(--mono);letter-spacing:-1.5px;flex-shrink:0}.floppy-mark{background:#312c22;border-color:#665537;color:#ffc17e;letter-spacing:normal;font-size:24px}.floppy-mark i{display:block;width:24px;height:24px;border:2px solid currentColor;border-radius:3px;position:relative}.floppy-mark i:before{content:"";position:absolute;top:0;left:5px;width:11px;height:7px;background:currentColor}.floppy-mark i:after{content:"";position:absolute;width:14px;height:9px;bottom:2px;left:3px;border:1px solid currentColor}.status{font:600 12px/1.1 var(--mono);border:1px solid var(--line);padding:7px 10px;border-radius:20px;color:var(--muted);white-space:nowrap}.status.live{border-color:#516e45;color:var(--accent);background:#253223}.project h3{margin:0 0 7px;font-size:25px;letter-spacing:-.035em;line-height:1.2}.project .subline{font:500 13px/1.4 var(--mono);color:var(--accent);margin:0 0 14px}.project p:not(.subline){color:var(--muted);margin:0 0 21px;max-width:500px;line-height:1.65}.project-actions{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.textlink{font-weight:700;font-size:14px;padding:12px 7px;color:var(--muted)}.textlink:hover{color:var(--accent)}.other{margin-top:30px}.other h3{font-size:16px;font-weight:680;letter-spacing:-.02em;color:var(--muted);margin:0 0 9px}.compact-list{border-top:1px solid var(--line)}.compact-project{display:grid;grid-template-columns:180px 1fr auto;align-items:center;gap:24px;padding:15px 3px;border-bottom:1px solid var(--line)}.compact-project strong{font-size:16px}.compact-project span{font-size:14px;color:var(--muted)}.compact-project a{font:600 13px/1.5 var(--mono);color:var(--accent);padding-block:5px}.compact-project a:hover{text-decoration:underline}
+    .websites{border-top:1px solid var(--line);padding-block:47px 49px}.site-card{display:grid;grid-template-columns:68px minmax(0,1fr) auto;gap:21px;align-items:center;padding:25px 28px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.site-icon{width:64px;height:64px;border:1px solid #695641;border-radius:10px;background:#302a22;color:#eac69c;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;font:700 29px/1 Georgia,serif}.site-icon span:last-child{font:600 10px/1 var(--mono);letter-spacing:1px}.site-title{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.site-title h3{margin:0;font-size:23px;font-weight:720;letter-spacing:-.03em;line-height:1.3}.site-copy p{color:var(--muted);margin:7px 0 0;max-width:730px;font-size:15px;line-height:1.65}.site-copy .site-url{color:var(--accent);font:500 13px/1.5 var(--mono);overflow-wrap:anywhere}.site-cta{white-space:nowrap;justify-self:end}
+    .about{display:grid;grid-template-columns:1fr 1.03fr;gap:70px;padding-block:47px 56px;border-top:1px solid var(--line)}.about h2{max-width:420px;font-size:39px;letter-spacing:-.05em;line-height:1.15}.about h2 span{color:var(--accent)}.about p{margin:0 0 16px;color:var(--muted);font-size:16px;line-height:1.75}.about p strong{color:var(--ink);font-weight:650}.contact{background:#202b22;border:1px solid #405140;border-radius:10px;padding:29px 32px;display:flex;justify-content:space-between;align-items:center;gap:25px;margin-bottom:40px}.contact h2{font-size:27px;margin-bottom:4px}.contact p{margin:0;color:#b1bfaf}.contact .buttons{flex-shrink:0}.contact .secondary{border-color:#4c604c}.foot{padding-block:22px 33px;border-top:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between;gap:20px;color:var(--muted);font-size:13px}.foot p{margin:0}.foot-links{display:flex;flex-wrap:wrap;gap:17px}.foot-links a:hover{color:var(--accent)}.disclaimer{padding-bottom:30px;color:var(--muted);font-size:12px;max-width:920px;margin:0}
+    @media(max-width:850px){.hero{gap:26px;padding-block:48px;min-height:0}.hero h1{font-size:clamp(42px,6.8vw,60px)}.intro{font-size:17px}.hero-photo{aspect-ratio:1.1}.nav-right{gap:18px}.nav-links{gap:17px}.project{padding:21px}.about{gap:35px}.contact .buttons{flex-shrink:1}.compact-project{grid-template-columns:145px 1fr auto;gap:12px}}
+    @media(max-width:640px){.websites{padding-block:33px}.site-card{padding:19px;grid-template-columns:1fr;gap:13px}.site-icon{width:53px;height:53px;font-size:24px}.site-title h3{font-size:21px}.site-cta{justify-self:start}.wrap{padding-inline:22px}.nav{min-height:70px;flex-wrap:wrap;gap:12px;padding-block:14px}.brand{font-size:18px}.mark{width:35px;height:35px}.nav-right{gap:14px;flex:1;justify-content:flex-end}.nav-links{display:none}.hero{grid-template-columns:1fr;gap:22px;padding-block:39px}.hero h1{font-size:clamp(43px,11vw,62px)}.hero-copy{padding:0}.intro{margin:19px 0 24px}.hero-photo{aspect-ratio:1.55}.projects{padding-block:33px}.section-heading{align-items:flex-start;flex-wrap:wrap}.section-heading h2{font-size:29px}.project-grid{grid-template-columns:1fr;gap:12px}.project{padding:20px}.project-top{margin-bottom:18px}.project h3{font-size:24px}.compact-project{grid-template-columns:1fr auto;gap:4px 12px}.compact-project span{grid-row:2;grid-column:1}.compact-project a{grid-column:2;grid-row:1/3}.about{grid-template-columns:1fr;gap:18px;padding-block:35px}.about h2{font-size:34px}.contact{flex-direction:column;align-items:flex-start;padding:21px;margin-bottom:28px}.foot{flex-direction:column;gap:13px}.hero-photo .photo-caption{font-size:10px}.disclaimer{font-size:12px}.buttons .button{min-height:46px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main" data-en="Skip to content" data-it="Vai al contenuto">Skip to content</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Tzune Labs home"><span class="mark" aria-hidden="true">Tz</span><span>Tzune <small>Labs</small></span></a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#projects" data-en="Projects" data-it="Progetti">Projects</a>
+          <a href="#websites" data-en="Web apps" data-it="Web app">Web apps</a>
+          <a href="#about" data-en="About" data-it="Chi sono">About</a>
+          <a href="#contact" data-en="Contact" data-it="Contatti">Contact</a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language">
+          <button type="button" lang="en" aria-label="English" aria-pressed="true" data-lang="en">EN</button>
+          <button type="button" lang="it" aria-label="Italiano" aria-pressed="false" data-lang="it">IT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-en="Independent software by Tzune" data-it="Software indipendente, di Tzune">Independent software by Tzune</p>
+        <h1><span style="color:inherit" data-en="Software for the" data-it="Software per le">Software for the</span><span data-en="things I love." data-it="mie passioni.">things I love.</span></h1>
+        <p class="intro" data-en="I build tools for gamers, experimental apps and open-source software. Inspired by the games I play and the problems I love to solve." data-it="Creo strumenti per gamer, app sperimentali e software open source. Nascono dai giochi che amo e dai problemi che mi piace risolvere.">I build tools for gamers, experimental apps and open-source software. Inspired by the games I play and the problems I love to solve.</p>
+        <div class="buttons">
+          <a class="button primary" href="#projects" data-en="Explore my projects" data-it="Esplora i progetti">Explore my projects</a>
+          <a class="button secondary" href="https://github.com/Tzune85" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+      <figure class="hero-photo" style="margin:0">
+        <img src="assets/lab-workbench.webp" alt="A round smartwatch and a classic floppy disk on a workbench" width="1536" height="1024" data-alt-en="A round smartwatch and a classic floppy disk on a workbench" data-alt-it="Uno smartwatch rotondo e un floppy disk classico su un banco di lavoro">
+        <figcaption class="photo-caption" data-en="Retro hardware. Modern software." data-it="Hardware retro. Software moderno.">Retro hardware. Modern software.</figcaption>
+      </figure>
+    </section>
+    <section class="projects" id="projects">
+      <div class="section-heading">
+        <h2 data-en="Featured projects" data-it="Progetti in primo piano">Featured projects</h2>
+        <a class="all-link" href="https://github.com/Tzune85?tab=repositories" target="_blank" rel="noopener noreferrer" data-en="All repositories" data-it="Tutti i repository">All repositories</a>
+      </div>
+      <div class="project-grid">
+        <article class="project" id="sc-wrist-companion">
+          <div class="project-top"><div class="mini-mark" aria-hidden="true">SC</div><span class="status" data-en="In development" data-it="In sviluppo">In development</span></div>
+          <h3>SC Wrist Companion</h3>
+          <p class="subline">Wear OS · Android · Windows · Go</p>
+          <p data-en="Bring your Star Citizen telemetry to your wrist. A local PC companion connects to your smartwatch over Wi-Fi and delivers useful alerts with text and vibration." data-it="Porta la telemetria di Star Citizen al polso. Un companion locale sul PC si collega allo smartwatch via Wi-Fi e ti segnala gli avvisi con testo e vibrazione.">Bring your Star Citizen telemetry to your wrist. A local PC companion connects to your smartwatch over Wi-Fi and delivers useful alerts with text and vibration.</p>
+          <div class="project-actions"><a class="button secondary" href="mailto:support@tzune.dev?subject=SC%20Wrist%20Companion" data-en="Ask about the app" data-it="Contatta per l'app">Ask about the app</a><span class="textlink" data-en="Google Play release planned" data-it="Release Google Play prevista">Google Play release planned</span></div>
+        </article>
+        <article class="project" id="floppy-console">
+          <div class="project-top"><div class="mini-mark floppy-mark" aria-hidden="true"><i></i></div><span class="status live" data-en="MVP available" data-it="MVP disponibile">MVP available</span></div>
+          <h3>Floppy Console</h3>
+          <p class="subline">Windows 11 · C# · .NET · Open source</p>
+          <p data-en="Modern games. Retro rituals. Turn a 3.5-inch floppy into a cartridge for your PC games, complete with a DOS-inspired interface and a little 8-bit nostalgia." data-it="Giochi moderni, rituali retro. Trasforma un floppy da 3,5 pollici in una cartuccia per i giochi PC, con interfaccia ispirata a DOS e un pizzico di nostalgia a 8 bit.">Modern games. Retro rituals. Turn a 3.5-inch floppy into a cartridge for your PC games, complete with a DOS-inspired interface and a little 8-bit nostalgia.</p>
+          <div class="project-actions"><a class="button primary" href="https://github.com/Tzune85/floppy-console/releases" target="_blank" rel="noopener noreferrer" data-en="Download" data-it="Scarica">Download</a><a class="textlink" href="https://github.com/Tzune85/floppy-console" target="_blank" rel="noopener noreferrer" data-en="Source code" data-it="Codice sorgente">Source code</a></div>
+        </article>
+      </div>
+      <div class="other">
+        <h3 data-en="More from the lab" data-it="Altri esperimenti del lab">More from the lab</h3>
+        <div class="compact-list">
+          <article class="compact-project"><strong>goRPG</strong><span data-en="A classic text-adventure RPG written in Go." data-it="Un gioco di ruolo testuale in stile classico, scritto in Go.">A classic text-adventure RPG written in Go.</span><a href="https://github.com/Tzune85/goRPG" target="_blank" rel="noopener noreferrer">GitHub</a></article>
+          <article class="compact-project"><strong>Be Like a Crow Helper</strong><span data-en="A solo RPG companion with card drawing, an interactive map and adventure tracking." data-it="Un companion per il GDR in solitaria, con pesca delle carte, mappa interattiva e tracciamento dell'avventura.">A solo RPG companion with card drawing, an interactive map and adventure tracking.</span><a href="https://github.com/Tzune85/beLikeCrowHelper" target="_blank" rel="noopener noreferrer">GitHub</a></article>
+        </div>
+      </div>
+    </section>
+    <section class="websites" id="websites">
+      <div class="section-heading">
+        <h2 data-en="Web apps &amp; sites" data-it="Siti e web app">Web apps &amp; sites</h2>
+      </div>
+      <article class="site-card">
+        <div class="site-icon" aria-hidden="true"><span>W</span><span>FRP</span></div>
+        <div class="site-copy">
+          <div class="site-title"><h3>WFRP · Il libro dei destini</h3><span class="status live" data-en="Live" data-it="Online">Live</span></div>
+          <p class="site-url">wfrp-pg-roll.web.app</p>
+          <p data-en="An Italian-language character creator for Warhammer Fantasy Roleplay, 4th Edition. Create a character step by step, enter an existing character manually and export sheets to PDF or JSON." data-it="Un creatore di personaggi in italiano per Warhammer Fantasy Roleplay, 4ª edizione. Crea un personaggio passo dopo passo, inserisci manualmente una scheda esistente ed esportala in PDF o JSON.">An Italian-language character creator for Warhammer Fantasy Roleplay, 4th Edition. Create a character step by step, enter an existing character manually and export sheets to PDF or JSON.</p>
+        </div>
+        <a class="button primary site-cta" href="https://wfrp-pg-roll.web.app/" target="_blank" rel="noopener noreferrer" data-en="Visit website" data-it="Visita il sito">Visit website</a>
+      </article>
+    </section>
+    <section class="about" id="about">
+      <h2><span style="color:inherit" data-en="Test engineer by day." data-it="Test engineer di giorno.">Test engineer by day.</span><br><span data-en="Curious nerd by night." data-it="Nerd curioso di notte.">Curious nerd by night.</span></h2>
+      <div>
+        <p data-en="I'm Tzune, a test automation engineer based in Italy. Tzune Labs is my independent space to build software, experiment with technology and share the projects that come out of it." data-it="Sono Tzune, un test automation engineer in Italia. Tzune Labs è il mio spazio indipendente per creare software, sperimentare con la tecnologia e condividere i progetti che ne nascono.">I'm Tzune, a test automation engineer based in Italy. Tzune Labs is my independent space to build software, experiment with technology and share the projects that come out of it.</p>
+        <p data-en="I care about reliable software, thoughtful design, open source and keeping development as fun as the games that inspire it." data-it="Mi piace creare software affidabile, curato e open source, mantenendo lo sviluppo divertente quanto i giochi che mi ispirano.">I care about reliable software, thoughtful design, open source and keeping development as fun as the games that inspire it.</p>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div><h2 data-en="Let's talk." data-it="Parliamone.">Let's talk.</h2><p data-en="Ideas, suggestions, questions or support." data-it="Idee, suggerimenti, domande o assistenza.">Ideas, suggestions, questions or support.</p></div>
+      <div class="buttons"><a class="button primary" href="mailto:hello@tzune.dev">hello@tzune.dev</a><a class="button secondary" href="mailto:support@tzune.dev" data-en="App support" data-it="Assistenza app">App support</a></div>
+    </section>
+    <footer>
+      <div class="foot">
+        <p>© <span id="year">2026</span> Tzune Labs <span data-en="· Independent developer" data-it="· Sviluppatore indipendente">· Independent developer</span></p>
+        <div class="foot-links"><a href="https://github.com/Tzune85" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://buymeacoffee.com/tzune85" target="_blank" rel="noopener noreferrer" data-en="Support the lab" data-it="Supporta il lab">Support the lab</a></div>
+      </div>
+      <p class="disclaimer" data-en="SC Wrist Companion is an independent fan project and is not affiliated with Cloud Imperium Games. Star Citizen and other product names belong to their respective owners." data-it="SC Wrist Companion è un progetto indipendente realizzato da un fan, non affiliato a Cloud Imperium Games. Star Citizen e gli altri nomi di prodotto appartengono ai rispettivi titolari.">SC Wrist Companion is an independent fan project and is not affiliated with Cloud Imperium Games. Star Citizen and other product names belong to their respective owners.</p>
+    </footer>
+  </main>
+  <script>
+    (()=>{const setLanguage=lang=>{document.documentElement.lang=lang;document.querySelectorAll('[data-en][data-it]').forEach(el=>{el.textContent=el.dataset[lang]});document.querySelectorAll('[data-alt-en]').forEach(el=>{el.alt=el.dataset[lang==='it'?'altIt':'altEn']});document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));document.title=lang==='it'?'Tzune Labs · Software indipendente':'Tzune Labs · Independent software';};document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));document.getElementById('year').textContent=new Date().getFullYear();})();
+  </script>
+</body>
+</html>
