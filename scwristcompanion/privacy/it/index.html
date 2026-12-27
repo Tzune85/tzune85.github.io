@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111313">
+  <meta name="description" content="Informativa sulla privacy di SC Wrist Companion di Tzune Labs: telemetria locale, abbinamento, sicurezza, conservazione e contatti.">
+  <title>SC Wrist Companion — Informativa sulla privacy | Tzune Labs</title>
+  <link rel="canonical" href="https://tzune.dev/scwristcompanion/privacy/it/">
+  <link rel="alternate" hreflang="en" href="https://tzune.dev/scwristcompanion/privacy/">
+  <link rel="alternate" hreflang="it" href="https://tzune.dev/scwristcompanion/privacy/it/">
+  <link rel="alternate" hreflang="x-default" href="https://tzune.dev/scwristcompanion/privacy/">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="../privacy.css">
+</head>
+<body>
+  <a class="skip" href="#main">Vai al contenuto</a>
+  <header>
+    <div class="nav">
+      <a class="brand" href="/" aria-label="Home di Tzune Labs"><span class="mark" aria-hidden="true">Tz</span><span>Tzune <small>Labs</small></span></a>
+      <nav class="languages" aria-label="Lingua">
+        <a href="../" lang="en" hreflang="en">EN</a>
+        <a href="./" lang="it" hreflang="it" aria-current="page">IT</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <a class="back" href="/#sc-wrist-companion">← Torna a SC Wrist Companion</a>
+    <div class="page-head">
+      <p class="app-name">SC Wrist Companion</p>
+      <h1>Informativa sulla privacy</h1>
+      <p class="modified">Ultimo aggiornamento: <time datetime="2026-12-28">28 dicembre 2026</time></p>
+    </div>
+    <div class="summary"><p><strong>Locale per scelta.</strong> L'app visualizza la telemetria di gioco di Star Citizen ricevuta dal tuo companion Windows tramite la tua rete locale. Tzune Labs non riceve la tua telemetria di gioco, non gestisce un servizio cloud di telemetria e non usa pubblicità o tracciamento nell'app.</p></div>
+
+    <section>
+      <h2>1. Chi siamo</h2>
+      <p>SC Wrist Companion è pubblicata da Tzune Labs, sviluppatore indipendente con sede in Italia, identificato nel profilo sviluppatore dell'app su Google Play. L'informativa riguarda l'app Wear OS e il suo companion per Windows (il bridge). Per domande o richieste relative alla privacy scrivi a <a href="mailto:support@tzune.dev">support@tzune.dev</a>.</p>
+      <p>Si tratta di un progetto indipendente realizzato da un fan, non affiliato né approvato da Cloud Imperium Games o Roberts Space Industries.</p>
+    </section>
+
+    <section>
+      <h2>2. Quali dati tratta l'app e perché</h2>
+      <ul>
+        <li><strong>Telemetria di gioco:</strong> il bridge legge l'interfaccia locale di telemetria del gioco, in sola lettura, e invia lo stato corrente al tuo orologio abbinato. I dati possono includere stato della nave e del personaggio virtuale, navigazione e prestazioni del gioco. Lo stato del personaggio non corrisponde a dati sulla tua salute reale.</li>
+        <li><strong>Dati di abbinamento e connessione:</strong> un identificativo casuale dell'installazione, il modello dell'orologio, l'indirizzo e la porta sulla rete locale, l'impronta del certificato e il token di autenticazione servono a identificare, individuare e autenticare i tuoi dispositivi collegati. Durante l'abbinamento l'orologio invia al bridge l'identificativo dell'installazione e il modello.</li>
+        <li><strong>Credenziali e preferenze locali:</strong> la passphrase della telemetria di gioco è utilizzata esclusivamente sul PC; se scegli di salvarla, viene conservata nella Gestione credenziali di Windows. L'app memorizza i dati di abbinamento, le impostazioni e le preferenze sui tuoi dispositivi.</li>
+        <li><strong>Diagnostica:</strong> le build di sviluppo/debug possono conservare localmente un insieme limitato di eventi di connessione e informazioni temporali sullo stato energetico del dispositivo. Queste tracce non vengono caricate automaticamente e sono disabilitate nelle build Android non di debug. Puoi fornire volontariamente dati diagnostici quando chiedi assistenza.</li>
+      </ul>
+      <p>SC Wrist Companion non richiede un account utente online separato. I permessi Wear OS servono a individuare e connettere i dispositivi in rete, operare in primo piano, inviare notifiche, vibrare e mantenere il dispositivo attivo quando necessario. L'app non richiede accesso a contatti, fotocamera, microfono, posizione precisa o sensori della salute fisica.</p>
+    </section>
+
+    <section>
+      <h2>3. Dove vanno i dati e come vengono protetti</h2>
+      <p>La telemetria di gioco viaggia direttamente tra PC e orologio abbinato attraverso la tua rete; il bridge conserva lo stato corrente del gioco in memoria, senza caricare o archiviare lo stream. Il collegamento tra bridge e orologio usa la crittografia TLS autenticata e verifica l'identità del bridge abbinato. L'orologio protegge il token mediante crittografia con Android Keystore; il bridge Windows protegge la chiave privata tramite la protezione dati di Windows e conserva le impronte hash dei token degli orologi.</p>
+      <p>Tzune Labs non vende, aggrega o condivide dati di gioco o di abbinamento con inserzionisti o servizi di analisi; l'app non trasmette automaticamente questi dati allo sviluppatore. Non è necessario alcun backend di telemetria online.</p>
+      <p>Google Play, GitHub e Star Citizen possono trattare dati autonomamente quando utilizzi i loro servizi. Tali trattamenti sono disciplinati dalle rispettive informative: <a href="https://policies.google.com/privacy?hl=it">Google</a>, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> e <a href="https://robertsspaceindustries.com/privacy">Roberts Space Industries</a>. GitHub Pages, che ospita questa informativa, registra gli indirizzi IP dei visitatori per ragioni di sicurezza. La pagina dell'informativa non contiene script di analisi o pubblicità.</p>
+    </section>
+
+    <section>
+      <h2>4. Corrispondenza con l'assistenza</h2>
+      <p>Se contatti l'assistenza, Tzune Labs riceve il tuo indirizzo email, il messaggio e gli eventuali allegati o informazioni diagnostiche che fornisci volontariamente. Li utilizza per rispondere, analizzare i problemi e mantenere l'app. Ove si applichi il GDPR, la base giuridica dell'assistenza ordinaria e della risoluzione dei problemi è il legittimo interesse dello sviluppatore a rispondere alle richieste e mantenere l'affidabilità del software; i dati possono anche essere conservati quando previsto dalla legge.</p>
+      <p>La posta di assistenza è gestita tramite <a href="https://purelymail.com/privacy">Purelymail</a>, che <a href="https://support.purelymail.com/support/solutions/articles/159000437399-data-privacy">dichiara di ospitare l'infrastruttura email e i backup negli Stati Uniti</a>. La corrispondenza non viene utilizzata per finalità di marketing. Per informazioni sull'accesso, la cancellazione o il trattamento internazionale della corrispondenza, contatta lo sviluppatore.</p>
+      <p>Non inviare password, chiavi private, passphrase della telemetria o token di autenticazione nei messaggi di assistenza o nelle segnalazioni pubbliche.</p>
+    </section>
+
+    <section>
+      <h2>5. Conservazione e cancellazione</h2>
+      <ul>
+        <li>La telemetria di gioco in tempo reale è elaborata in memoria; l'app non mantiene uno storico di telemetria nel cloud.</li>
+        <li>Dati di abbinamento, credenziali e preferenze rimangono sui tuoi dispositivi fino alla sostituzione o rimozione. Interrompi la sessione per disconnetterti; revoca l'abbinamento sul PC per rimuovere l'autorizzazione e cancella i dati dell'app sull'orologio o disinstallala per eliminare la configurazione locale. Le credenziali di gioco salvate possono essere eliminate dalla Gestione credenziali di Windows. Le impostazioni locali del bridge possono essere rimosse dalla cartella dati dell'applicazione SCWristCompanion dopo aver chiuso il bridge.</li>
+        <li>I log di connessione di debug sono conservati localmente con rotazione dei file e dimensioni limitate. Cancella i dati dell'app o disinstalla la versione di debug per eliminarli.</li>
+        <li>La corrispondenza di assistenza è conservata soltanto per il tempo ragionevolmente necessario a gestire la richiesta, tutelare interessi legittimi o rispettare obblighi legali di conservazione.</li>
+      </ul>
+      <p>Non esiste un account Tzune Labs dell'app da cancellare. Puoi contattare l'assistenza per richiedere la cancellazione delle informazioni personali che hai inviato allo sviluppatore.</p>
+    </section>
+
+    <section>
+      <h2>6. I tuoi diritti e i contatti</h2>
+      <p>Ove applicabile, puoi richiedere l'accesso, la rettifica, la cancellazione dei dati personali, la limitazione del trattamento, la portabilità o opporti al trattamento. Puoi anche presentare un reclamo all'autorità competente per la protezione dei dati; in Italia, il <a href="https://www.garanteprivacy.it/">Garante per la protezione dei dati personali</a>.</p>
+      <p>Per richieste relative alla privacy scrivi a <a href="mailto:support@tzune.dev">support@tzune.dev</a>. Fornire informazioni all'assistenza è facoltativo, anche se alcune informazioni potrebbero essere necessarie per risolvere un problema.</p>
+      <p>Se il trattamento dei dati da parte dell'app cambia, l'informativa verrà aggiornata a questo indirizzo, insieme alla data di revisione.</p>
+    </section>
+
+    <footer><p>© 2026 Tzune Labs · SC Wrist Companion</p><p><a href="/">tzune.dev</a> · <a href="../" lang="en" hreflang="en">Privacy policy in English</a></p></footer>
+  </main>
+</body>
+</html>
