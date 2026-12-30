@@ -18,4 +18,4 @@ GitHub Pages documentation: https://docs.github.com/en/pages/configuring-a-custo
 Text strings in index.html carry data-en and data-it values. Update both translations as well as the initial English text.
 SC Wrist Companion has a bilingual product page at `scwristcompanion/` (English) and `scwristcompanion/it/` (Italian); both use `scwristcompanion/product.css`. Update both pages together. Windows downloads link to the public distribution repository’s latest release; the source repository remains private. Update the Wear OS availability and add the Play Store link when approved. The existing privacy policy URLs remain stable.
 
-The workbench image is a generated conceptual image, not a screenshot of the actual app. The Tz logo is a first draft.
+The workbench image is a generated conceptual image, not a screenshot of the actual app. The Tzune Labs digital-anvil mark lives in `assets/tzune-labs-mark.svg`. The matching favicon is provided in SVG and PNG formats.
