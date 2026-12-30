@@ -18,7 +18,7 @@ header { border-bottom: 1px solid var(--line); }
 .nav { max-width: 1180px; margin: auto; padding: 18px 32px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); font-size: 19px; font-weight: 770; letter-spacing: -.7px; text-decoration: none; white-space: nowrap; }
 .brand small { color: var(--muted); font-size: inherit; font-weight: 550; }
-.mark { width: 39px; height: 39px; display: grid; place-items: center; background: var(--accent); color: #151c14; border-radius: 7px; font-weight: 850; letter-spacing: -2px; }
+.mark { display:block; width:48px; height:48px; flex-shrink:0; object-fit:contain; }
 .languages { display: flex; gap: 3px; border: 1px solid var(--line); border-radius: 7px; padding: 3px; }
 .languages a { min-width: 42px; padding: 5px 9px; color: var(--muted); font: 650 12px/1.6 var(--mono); text-align: center; text-decoration: none; border-radius: 4px; }
 .languages [aria-current="page"] { color: #151c14; background: var(--accent); }
@@ -44,7 +44,7 @@ footer p { margin-bottom: 4px; }
 @media (max-width: 600px) {
   .nav { padding: 15px 20px; gap: 12px; }
   .brand { font-size: 17px; gap: 8px; }
-  .mark { width: 34px; height: 34px; }
+  .mark { width:42px; height:42px; }
   main { padding: 30px 20px 46px; }
   .page-head { padding-top: 22px; }
   .summary { padding: 16px; }
