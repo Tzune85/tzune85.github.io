@@ -16,6 +16,6 @@ GitHub Pages documentation: https://docs.github.com/en/pages/configuring-a-custo
 
 ## Updating content
 Text strings in index.html carry data-en and data-it values. Update both translations as well as the initial English text.
-SC Wrist Companion is marked in development rather than linking to a private repo. Replace the contact link with the actual Play Store link when approved. A privacy policy for the mobile app should be written after its data handling and distribution configuration are confirmed; this kit does not invent one.
+SC Wrist Companion has a bilingual product page at `scwristcompanion/` (English) and `scwristcompanion/it/` (Italian); both use `scwristcompanion/product.css`. Update both pages together. Windows downloads link to the public distribution repository’s latest release; the source repository remains private. Update the Wear OS availability and add the Play Store link when approved. The existing privacy policy URLs remain stable.
 
 The workbench image is a generated conceptual image, not a screenshot of the actual app. The Tz logo is a first draft.
