@@ -66,11 +66,11 @@
       </div>
       <div class="project-grid">
         <article class="project" id="sc-wrist-companion">
-          <div class="project-top"><div class="mini-mark" aria-hidden="true">SC</div><span class="status" data-en="In development" data-it="In sviluppo">In development</span></div>
+          <div class="project-top"><div class="mini-mark" aria-hidden="true">SC</div><span class="status live" data-en="Windows available" data-it="Windows disponibile">Windows available</span></div>
           <h3>SC Wrist Companion</h3>
           <p class="subline">Wear OS · Android · Windows · Go</p>
           <p data-en="Bring your Star Citizen telemetry to your wrist. A local PC companion connects to your smartwatch over Wi-Fi and delivers useful alerts with text and vibration." data-it="Porta la telemetria di Star Citizen al polso. Un companion locale sul PC si collega allo smartwatch via Wi-Fi e ti segnala gli avvisi con testo e vibrazione.">Bring your Star Citizen telemetry to your wrist. A local PC companion connects to your smartwatch over Wi-Fi and delivers useful alerts with text and vibration.</p>
-          <div class="project-actions"><a class="button secondary" href="mailto:support@tzune.dev?subject=SC%20Wrist%20Companion" data-en="Ask about the app" data-it="Contatta per l'app">Ask about the app</a><span class="textlink" data-en="Google Play release planned" data-it="Release Google Play prevista">Google Play release planned</span><a class="textlink" href="/scwristcompanion/privacy/" data-privacy-link data-en="Privacy policy" data-it="Informativa privacy">Privacy policy</a></div>
+          <div class="project-actions"><a class="button primary" href="/scwristcompanion/" data-product-link data-en="Explore the app" data-it="Scopri l’app">Explore the app</a><a class="textlink" href="https://github.com/Tzune85/sc-wrist-companion-download/releases/latest" data-en="Windows download" data-it="Download Windows">Windows download</a><a class="textlink" href="/scwristcompanion/privacy/" data-privacy-link data-en="Privacy policy" data-it="Informativa privacy">Privacy policy</a></div>
         </article>
         <article class="project" id="floppy-console">
           <div class="project-top"><div class="mini-mark floppy-mark" aria-hidden="true"><i></i></div><span class="status live" data-en="MVP available" data-it="MVP disponibile">MVP available</span></div>
@@ -122,7 +122,7 @@
     </footer>
   </main>
   <script>
-    (()=>{const setLanguage=lang=>{document.documentElement.lang=lang;document.querySelectorAll('[data-en][data-it]').forEach(el=>{el.textContent=el.dataset[lang]});document.querySelectorAll('[data-alt-en]').forEach(el=>{el.alt=el.dataset[lang==='it'?'altIt':'altEn']});document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));document.querySelectorAll('[data-privacy-link]').forEach(a=>a.href=lang==='it'?'/scwristcompanion/privacy/it/':'/scwristcompanion/privacy/');document.title=lang==='it'?'Tzune Labs · Software indipendente':'Tzune Labs · Independent software';};document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));document.getElementById('year').textContent=new Date().getFullYear();})();
+    (()=>{const setLanguage=lang=>{document.documentElement.lang=lang;document.querySelectorAll('[data-en][data-it]').forEach(el=>{el.textContent=el.dataset[lang]});document.querySelectorAll('[data-alt-en]').forEach(el=>{el.alt=el.dataset[lang==='it'?'altIt':'altEn']});document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));document.querySelectorAll('[data-product-link]').forEach(a=>a.href=lang==='it'?'/scwristcompanion/it/':'/scwristcompanion/');document.querySelectorAll('[data-privacy-link]').forEach(a=>a.href=lang==='it'?'/scwristcompanion/privacy/it/':'/scwristcompanion/privacy/');document.title=lang==='it'?'Tzune Labs · Software indipendente':'Tzune Labs · Independent software';};document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));if(new URLSearchParams(location.search).get('lang')==='it')setLanguage('it');document.getElementById('year').textContent=new Date().getFullYear();})();
   </script>
 </body>
 </html>

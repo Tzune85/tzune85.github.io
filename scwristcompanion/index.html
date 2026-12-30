@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111313">
+  <meta name="description" content="Star Citizen telemetry on your Wear OS watch. Download the Windows companion, read the setup guide and see how local pairing works.">
+  <meta property="og:title" content="SC Wrist Companion — Star Citizen telemetry on your wrist | Tzune Labs">
+  <meta property="og:description" content="Star Citizen telemetry on your Wear OS watch. Download the Windows companion, read the setup guide and see how local pairing works.">
+  <meta property="og:type" content="website">
+  <title>SC Wrist Companion — Star Citizen telemetry on your wrist | Tzune Labs</title>
+  <link rel="canonical" href="https://tzune.dev/scwristcompanion/">
+  <link rel="alternate" hreflang="en" href="https://tzune.dev/scwristcompanion/">
+  <link rel="alternate" hreflang="it" href="https://tzune.dev/scwristcompanion/it/">
+  <link rel="alternate" hreflang="x-default" href="https://tzune.dev/scwristcompanion/">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/scwristcompanion/product.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap nav">
+    <a class="brand" href="/" aria-label="Tzune Labs"><span class="mark" aria-hidden="true">Tz</span><span>Tzune <small>Labs</small></span></a>
+    <div class="nav-right"><nav class="nav-links" aria-label="Main navigation">
+      <a href="#downloads">Downloads</a><a href="#setup">Setup</a><a href="/scwristcompanion/privacy/">Privacy policy</a>
+    </nav><nav class="languages" aria-label="Language">
+      <a href="/scwristcompanion/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/scwristcompanion/it/" lang="it" hreflang="it">IT</a>
+    </nav></div>
+  </div></header>
+  <main class="wrap" id="main">
+    <a class="back" href="/#projects">← All projects</a>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Star Citizen · Windows &amp; Wear OS</p>
+        <h1>SC Wrist Companion</h1>
+        <p class="kicker" style="font-size:18px;margin:14px 0 0">Your flight data. On your wrist.</p>
+        <p class="intro">SC Wrist Companion brings Star Citizen telemetry to your smartwatch. Check your heading, monitor your landing gear and get vibration alerts for low fuel without losing focus on the game.</p>
+        <div class="buttons"><a class="button primary" href="https://github.com/Tzune85/sc-wrist-companion-download/releases/latest">Download for Windows</a><a class="button secondary" href="#setup">Setup guide</a></div>
+      </div>
+      <figure class="flow">
+        <div class="flow-node"><span class="flow-mark" aria-hidden="true">SC</span><div><strong>Star Citizen</strong><small>Game Telemetry</small></div></div>
+        <div class="connector">Local read-only telemetry</div><div class="flow-node"><span class="flow-mark" aria-hidden="true">PC</span><div><strong>Windows companion</strong><small>Reads game data</small></div></div>
+        <div class="connector">Authenticated local connection</div><div class="flow-node"><span class="flow-mark" aria-hidden="true">OS</span><div><strong>Wear OS watch</strong><small>Dashboards and vibration alerts</small></div></div>
+        <figcaption>How it works — no cloud telemetry backend required.</figcaption>
+      </figure>
+    </section>
+    <section><h2>Flight information at a glance</h2><div class="grid">
+      <article class="tile"><h3>Heading &amp; navigation</h3><p>Check your compass heading directly on your watch.</p></article>
+      <article class="tile"><h3>Landing gear</h3><p>Monitor your landing gear status as you approach a landing.</p></article>
+      <article class="tile"><h3>Low fuel alerts</h3><p>Get a vibration alert when fuel runs low. Vibration follows your watch settings.</p></article>
+    </div></section>
+    <section id="downloads"><h2>Downloads</h2><div class="grid downloads">
+      <article class="tile download"><span class="status available">Available</span><h3>Windows x64 companion</h3><p>Install the PC bridge from the latest public GitHub release. The watch app is required to display telemetry on your wrist.</p>
+        <div class="buttons"><a class="button primary" href="https://github.com/Tzune85/sc-wrist-companion-download/releases/latest">Latest release</a><a class="button secondary" href="https://github.com/Tzune85/sc-wrist-companion-download/releases">All releases</a></div>
+        <p class="checks"><a class="link" href="https://github.com/Tzune85/sc-wrist-companion-download/releases/latest/download/SHA256SUMS">SHA256SUMS</a> · <a class="link" href="https://github.com/Tzune85/sc-wrist-companion-download#english">Verify the installer</a></p>
+      </article>
+      <article class="tile download"><span class="status">Google Play release in preparation</span><h3>Wear OS app</h3><p>The watch app is being prepared for Google Play. Tested on OnePlus Watch 2R; check other watch compatibility when the app is available.</p></article>
+    </div></section>
+    <section id="setup"><h2>Get connected</h2><p class="section-copy">You will need the Windows companion, the Wear OS app and a Star Citizen build with Game Telemetry available.</p>
+      <ol class="steps"><li>Connect your PC and watch to the same local network; enable Wi-Fi on the watch.</li>
+        <li>In Star Citizen options, enable Game Telemetry, set Local Services Access to Local Only and leave Game Telemetry Actions off.</li>
+        <li>Copy the Game Telemetry Passphrase into the Windows companion settings, save and start the bridge.</li>
+        <li>Use Pair Watch on the PC and Pair with PC → Find PC on the watch. Enter the six-digit pairing code, start the watch bridge and allow notifications.</li></ol>
+      <a class="link" href="https://github.com/Tzune85/sc-wrist-companion-download#english">Full installation and pairing guide</a>
+    </section>
+    <section id="support"><h2>Privacy &amp; support</h2><p class="section-copy">Telemetry is read-only and stays on your local network. For privacy details, read the privacy policy. For troubleshooting and bug reports, use the public download repository or contact support. Never share passphrases or pairing codes.</p><div class="buttons">
+      <a class="button secondary" href="/scwristcompanion/privacy/">Privacy policy</a>
+      <a class="button secondary" href="https://github.com/Tzune85/sc-wrist-companion-download/issues">Report an issue</a>
+      <a class="button secondary" href="mailto:support@tzune.dev?subject=SC%20Wrist%20Companion">Email support</a>
+    </div></section>
+    <footer class="foot"><p>© 2026 Tzune Labs · SC Wrist Companion</p><p>SC Wrist Companion is an independent fan project, not affiliated with Cloud Imperium Games or Roberts Space Industries.</p></footer>
+  </main>
+</body>
+</html>
